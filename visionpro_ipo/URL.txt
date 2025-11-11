@@ -1,1 +1,1 @@
-Pega aquí la URL pública de tu web (GitHub Pages, Netlify, Vercel, etc.) y guarda el archivo.
+file:///Users/administrador/Documents/GitHub/trabajo_IPO/visionpro_ipo/index.html
